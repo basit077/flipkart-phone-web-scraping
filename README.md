@@ -90,4 +90,4 @@ Data Science Trainee | Python | SQL | Power BI
 [LinkedIn](https://www.linkedin.com/in/peerzadha-abdul-basit) | [GitHub](https://github.com/basit077)
 
 ## Disclaimer
-This project was built for educational purposes to demonstrate web scraping and data extraction skills. Web scraping should always be done in compliance with a website's Terms of Service and robots.txt policy.
+This project was built for educational purposes only.
